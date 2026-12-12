@@ -86,6 +86,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/events" className="hover:text-[#d4e89e] transition-colors">
+                  Events
+                </Link>
+              </li>
+              <li>
                 <Link href="/#programs" className="hover:text-[#d4e89e] transition-colors">
                   Our Programs
                 </Link>

@@ -68,6 +68,12 @@ export const Navbar = () => {
               Impact
             </Link>
             <Link 
+              href="/events" 
+              className="text-gray-700 hover:text-green-800 font-medium transition-colors text-sm lg:text-base"
+            >
+              Events
+            </Link>
+            <Link 
               href="/blogs" 
               className="text-gray-700 hover:text-green-800 font-medium transition-colors text-sm lg:text-base"
             >
@@ -153,6 +159,13 @@ export const Navbar = () => {
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Impact
+              </Link>
+              <Link 
+                href="/events" 
+                className="text-gray-700 hover:text-green-800 font-medium transition-colors px-2 py-1"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                Events
               </Link>
               <Link 
                 href="/blogs" 
