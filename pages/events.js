@@ -184,12 +184,12 @@ export default function EventsPage() {
                       {event.summary}
                     </p>
                   </div>
-                  <div className="mt-5 pt-4 border-t border-gray-100 flex items-center justify-between text-xs font-semibold text-green-900">
-                    <span className="inline-flex items-center gap-1.5">
-                      <MapPin className="w-3.5 h-3.5" />
-                      {event.venue}
+                  <div className="mt-5 pt-4 border-t border-gray-100 flex items-center justify-between gap-3 text-xs font-semibold text-green-900">
+                    <span className="inline-flex items-center gap-1.5 min-w-0 truncate">
+                      <MapPin className="w-3.5 h-3.5 shrink-0" />
+                      <span className="truncate">{event.venue}</span>
                     </span>
-                    <span className="inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                    <span className="inline-flex items-center gap-1 shrink-0 group-hover:translate-x-1 transition-transform">
                       Explore <ArrowRight className="w-3.5 h-3.5" />
                     </span>
                   </div>

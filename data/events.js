@@ -9,7 +9,7 @@ export const eventsData = [
     status: "Community Impact Drive",
     date: "Monsoon Education Drive",
     time: "Community Welfare Programme",
-    venue: "Khakhwade Community Programme",
+    venue: "Kharwade Gaon, Mulshi",
     entry: "Students & Families",
     coverImage: "/events/scholarship-distribution.png",
     gallery: [
@@ -32,7 +32,7 @@ export const eventsData = [
     partners: [
       {
         role: "Organised By",
-        name: "Mhasoba Devasthan Trust, Khakhwade, Maitra Jivache & Ekarth Foundation",
+        name: "Mhasoba Devasthan Trust, Kharwade Gaon, Mulshi, Maitra Jivache & Ekarth Foundation",
       },
       {
         role: "Inspired By",
@@ -42,14 +42,14 @@ export const eventsData = [
     summary:
       "At Ekarth Foundation, we believe no student should be held back from learning because of their circumstances. With this belief, a scholarship and raincoat distribution programme was held with great enthusiasm.",
     paragraphs: [
-      "At Ekarth Foundation, we believe no student should be held back from learning because of their circumstances. With this belief, a scholarship and raincoat distribution programme was held with great enthusiasm, organised by Mhasoba Devasthan Trust, Khakhwade, Maitra Jivache and Ekarth Foundation, and inspired by the guidance of Hon. Chandrakant Dada Patil.",
+      "At Ekarth Foundation, we believe no student should be held back from learning because of their circumstances. With this belief, a scholarship and raincoat distribution programme was held with great enthusiasm, organised by Mhasoba Devasthan Trust, Kharwade Gaon, Mulshi, Maitra Jivache and Ekarth Foundation, and inspired by the guidance of Hon. Chandrakant Dada Patil.",
       "Under this initiative, deserving students received financial assistance for their education, along with raincoats to help them reach school comfortably and safely through the monsoon.",
       "This is a small step toward giving students' education a fresh direction and new hope. We are grateful to our partners, supporters and well-wishers, and we remain committed to standing by every student who dreams of learning and growing.",
     ],
     highlights: [
       "Direct educational scholarship assistance for deserving students",
       "Monsoon raincoats distributed so students commute safely to school",
-      "Joint grassroots effort with Mhasoba Devasthan Trust, Khakhwade & Maitra Jivache",
+      "Joint grassroots effort with Mhasoba Devasthan Trust, Kharwade Gaon, Mulshi & Maitra Jivache",
     ],
     closingLine: "Together, let's make sure every child's path to education is a little easier.",
   },
@@ -175,8 +175,33 @@ export const eventsData = [
     govtLogo: "/events/maharashtra-shasan-logo.png",
     govtLogoAlt: "Government of Maharashtra (महाराष्ट्र शासन)",
     govtLogoLabel: "Government of Maharashtra",
-    coverImage: "/events/bhavgeet-poster.jpeg",
+    coverImage: "/events/bhavgeet-stage-ensemble.jpeg",
     gallery: [
+      {
+        src: "/events/bhavgeet-stage-ensemble.jpeg",
+        alt: "Musicians and vocalists performing Bhavgeet: Ek Smaranranjan on stage at Balgandharva Rangmandir",
+        caption: "Live musical ensemble performing classic Marathi Bhavgeet melodies at Balgandharva Rangmandir, Pune",
+      },
+      {
+        src: "/events/bhavgeet-souvenir-release.jpeg",
+        alt: "Hon. Puneet Joshi and dignitaries unveiling the Bhavgeet: Ek Smaranranjan souvenir on stage",
+        caption: "Hon. Puneet Joshi with organisers and artists unveiling the Bhavgeet: Ek Smaranranjan souvenir",
+      },
+      {
+        src: "/events/bhavgeet-dignitaries-stage.jpeg",
+        alt: "Dignitaries, organisers, and artists gathered on stage during Bhavgeet: Ek Smaranranjan",
+        caption: "Dignitaries, organisers, and acclaimed artists together on stage at Balgandharva Rangmandir",
+      },
+      {
+        src: "/events/bhavgeet-singers.jpeg",
+        alt: "Artists presenting Bhavgeet melodies and poetry on stage",
+        caption: "Artists sharing cherished Marathi poetry and Bhavgeet renditions with the audience",
+      },
+      {
+        src: "/events/bhavgeet-audience.jpeg",
+        alt: "Full auditorium audience applauding at Balgandharva Rangmandir, Pune",
+        caption: "Enthusiastic full-house audience enjoying the musical evening at Balgandharva Rangmandir",
+      },
       {
         src: "/events/bhavgeet-poster.jpeg",
         alt: "Bhavgeet: Ek Smaranranjan Official Event Poster",
@@ -194,13 +219,13 @@ export const eventsData = [
       },
       {
         role: "Supported By",
-        name: "Hon. Corporator Puneet Joshi & Ekarth Foundation",
+        name: "Hon. Puneet Joshi & Ekarth Foundation",
       },
     ],
     summary:
-      "On Thursday, 10 December 2026, Ekarth Foundation, together with Hon. Corporator Puneet Joshi, supported Bhavgeet: Ek Smaranranjan, a musical evening celebrating the timeless tradition of Marathi Bhavgeet.",
+      "On Thursday, 10 December 2026, Ekarth Foundation, together with Hon. Puneet Joshi, supported Bhavgeet: Ek Smaranranjan, a musical evening celebrating the timeless tradition of Marathi Bhavgeet.",
     paragraphs: [
-      "On Thursday, 10 December 2026, Ekarth Foundation, together with Hon. Corporator Puneet Joshi, supported Bhavgeet: Ek Smaranranjan, a musical evening celebrating the timeless tradition of Marathi Bhavgeet.",
+      "On Thursday, 10 December 2026, Ekarth Foundation, together with Hon. Puneet Joshi, supported Bhavgeet: Ek Smaranranjan, a musical evening celebrating the timeless tradition of Marathi Bhavgeet.",
       "Presented by the Cultural Affairs Department, Government of Maharashtra, and the Directorate of Cultural Affairs, Maharashtra State, Mumbai, the programme was organised by Shubhangi Damle and Ajay Dhongade. It was held at Balgandharva Rangmandir, Pune, at 6:00 PM, with free entry for all.",
       "Bhavgeet has a special place in Marathi culture, with its poetry and music carrying emotions that stay with us for generations. The evening let music lovers relive those cherished melodies and share them with a new audience.",
       "We thank the Government of Maharashtra, the organisers, the artists and everyone who attended, and we look forward to supporting more such cultural events.",
