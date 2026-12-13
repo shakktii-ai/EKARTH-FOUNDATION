@@ -333,7 +333,7 @@ function Donate() {
             </p>
 
             <p className='text-gray-700 mb-4 leading-relaxed'>
-              Every contribution you make helps a child stay in school &mdash; funding up to &#8377; 5,000 in school fees, providing textbooks and notebooks, or delivering essential healthcare support that brings relief and stability to struggling households.
+              Every contribution you make helps a child stay in school &mdash; supporting school fees, providing textbooks and notebooks, or delivering essential healthcare support that brings relief and stability to struggling households.
             </p>
 
             <p className='text-gray-700 mb-4 leading-relaxed'>

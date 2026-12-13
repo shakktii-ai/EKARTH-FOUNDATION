@@ -444,7 +444,7 @@ function About() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 mb-8">
                 {[
-                  "Provide educational scholarships to underprivileged girls and youth (up to ₹5,000/student)",
+                  "Provide educational scholarships to underprivileged girls and youth",
                   "Support needy patients through hospital donations and medical aid",
                   "Organise competitions to identify and nurture young talent",
                   "Run skill development programmes for underprivileged individuals",

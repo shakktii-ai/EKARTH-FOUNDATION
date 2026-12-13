@@ -38,7 +38,7 @@ const fallbackStories = [
   {
     slug: "education-scholarship-drive",
     title: "Education Scholarship Drive Across Pune",
-    description: "Ekarth Foundation provides up to ₹5,000 scholarship aid per eligible student directly to educational institutions to ensure zero dropouts due to financial hardship.",
+    description: "Ekarth Foundation provides scholarship aid for eligible students directly to educational institutions to ensure zero dropouts due to financial hardship.",
     youtubeLink: "",
     image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1200&auto=format&fit=crop",
   },

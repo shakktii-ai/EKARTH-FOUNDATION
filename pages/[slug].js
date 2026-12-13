@@ -7,7 +7,7 @@ import Link from 'next/link';
 const fallbackStoriesMap = {
   "education-scholarship-drive": {
     title: "Education Scholarship Drive Across Pune",
-    description: "Ekarth Foundation provides up to ₹5,000 scholarship aid per eligible student directly to educational institutions to ensure zero dropouts due to financial hardship. Through our stringent 4-step evaluation process, we identify students with great academic promise and severe financial constraints, disbursing aid directly to schools and colleges to maintain 100% transparency.",
+    description: "Ekarth Foundation provides scholarship aid for eligible students directly to educational institutions to ensure zero dropouts due to financial hardship. Through our stringent 4-step evaluation process, we identify students with great academic promise and severe financial constraints, disbursing aid directly to schools and colleges to maintain 100% transparency.",
     youtubeLink: "",
     image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1200&auto=format&fit=crop",
   },

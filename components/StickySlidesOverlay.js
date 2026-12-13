@@ -48,7 +48,7 @@ export default function StickySlidesOverlay() {
     {
       num: "1",
       title: "Education Scholarships",
-      desc: "Annual scholarship support for deserving underprivileged girls and youth to help cover tuition, books and educational materials. Scholarships of up to ₹5,000 per student.",
+      desc: "Annual scholarship support for deserving underprivileged girls and youth to help cover tuition, books and educational materials.",
     },
     {
       num: "2",

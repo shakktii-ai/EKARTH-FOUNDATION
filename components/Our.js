@@ -34,7 +34,7 @@ export default function Our() {
   const defaultImpactStories = [
     {
       title: "Education & Scholarships",
-      description: "Structured scholarship assistance of up to ₹5,000 per student, ensuring that financial vulnerability never forces adolescents to drop out of school.",
+      description: "Structured scholarship assistance for deserving students, ensuring that financial vulnerability never forces adolescents to drop out of school.",
       tag: "Academic Continuity",
       icon: BookOpen,
       slug: "about",
