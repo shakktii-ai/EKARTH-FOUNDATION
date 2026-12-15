@@ -16,16 +16,17 @@ import {
   Images,
   Ticket,
 } from "lucide-react";
-import { eventCategories, eventsData } from "@/data/events";
+import { programCategories, programsData } from "@/data/programs";
+import ProgramImageSlider from "@/components/ProgramImageSlider";
 
-export default function EventsPage() {
+export default function ProgramsPage() {
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [lightbox, setLightbox] = useState(null); // { images: [], index: 0, title: "" }
 
-  const filteredEvents =
+  const filteredPrograms =
     selectedCategory === "All"
-      ? eventsData
-      : eventsData.filter((ev) => ev.category === selectedCategory);
+      ? programsData
+      : programsData.filter((prog) => prog.category === selectedCategory);
 
   const openLightbox = (images, index, title) => {
     setLightbox({ images, index, title });
@@ -67,10 +68,10 @@ export default function EventsPage() {
   return (
     <>
       <Head>
-        <title>Events &amp; Cultural Initiatives | Ekarth Foundation</title>
+        <title>Programs &amp; Cultural Initiatives | Ekarth Foundation</title>
         <meta
           name="description"
-          content="Explore Ekarth Foundation's events including Bhavgeet: Ek Smaranranjan, Pt. Rohini Bhate Nrutya Mahotsav, and Scholarship & Raincoat Distribution Programmes."
+          content="Explore Ekarth Foundation's programs including UPSC Guidance Programme, Scholarship & Raincoat Distribution, Pt. Rohini Bhate Nrutya Mahotsav, and Bhavgeet: Ek Smaranranjan."
         />
       </Head>
 
@@ -81,7 +82,7 @@ export default function EventsPage() {
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 mb-4 rounded-full bg-[#e8f79a]/75 text-green-900 text-xs font-semibold tracking-wider uppercase">
                 <Sparkles className="w-3.5 h-3.5" />
-                Events &amp; Community Milestones
+                Programs &amp; Community Milestones
               </div>
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-light text-gray-900 leading-tight">
                 Celebrating Culture. <br />
@@ -93,18 +94,18 @@ export default function EventsPage() {
 
             <div className="max-w-xl text-gray-700 font-light text-base sm:text-lg leading-relaxed">
               <p>
-                From preserving Maharashtra&apos;s timeless classical dance and
-                Marathi musical traditions to equipping deserving students for
-                school, explore the programmes and gatherings led and supported
-                by Ekarth Foundation.
+                From mentoring UPSC aspirants and supporting rural students
+                through monsoon drives to preserving Maharashtra&apos;s timeless
+                classical dance and Marathi musical heritage, explore Ekarth
+                Foundation&apos;s flagship programs.
               </p>
             </div>
           </div>
 
-          {/* Highlight Metrics + Filter Tabs */}
+          {/* Filter Tabs + Highlight Metrics */}
           <div className="mt-10 pt-8 border-t border-green-900/15 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="flex flex-wrap gap-2.5">
-              {eventCategories.map((category) => {
+              {programCategories.map((category) => {
                 const isActive = selectedCategory === category;
                 return (
                   <button
@@ -130,7 +131,7 @@ export default function EventsPage() {
               </span>
               <span className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-green-900/15">
                 <Award className="w-4 h-4 text-green-800" />
-                Scholarships for Students &amp; Gurus
+                UPSC, Student &amp; Guru Support
               </span>
             </div>
           </div>
@@ -140,54 +141,54 @@ export default function EventsPage() {
       {/* Quick Overview Cards */}
       <section className="bg-[#f5f3ed] py-12 px-4 sm:px-6 lg:px-12 font-manrope">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {filteredEvents.map((event) => (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {filteredPrograms.map((program) => (
               <a
-                key={event.id}
-                href={`#${event.id}`}
+                key={program.id}
+                href={`#${program.id}`}
                 className="group bg-white rounded-3xl overflow-hidden border border-gray-900/10 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col"
               >
-                <div className="relative h-56 w-full overflow-hidden bg-[#162b1b]">
+                <div className="relative h-52 w-full overflow-hidden bg-[#162b1b]">
                   <img
-                    src={event.coverImage}
-                    alt={event.title}
+                    src={program.coverImage}
+                    alt={program.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute top-3 left-3 flex flex-wrap gap-2">
                     <span className="px-3 py-1 rounded-full bg-[#edffaa] text-[#162b1b] text-xs font-semibold shadow-sm">
-                      {event.category}
+                      {program.category}
                     </span>
                   </div>
-                  {event.govtLogo && (
+                  {program.govtLogo && (
                     <div
-                      title={event.govtLogoAlt}
-                      className="absolute top-3 right-3 h-12 w-12 rounded-xl bg-white/95 backdrop-blur-sm p-1.5 shadow-md border border-amber-200/80 flex items-center justify-center"
+                      title={program.govtLogoAlt}
+                      className="absolute top-3 right-3 h-11 w-11 rounded-xl bg-white/95 backdrop-blur-sm p-1.5 shadow-md border border-amber-200/80 flex items-center justify-center"
                     >
                       <img
-                        src={event.govtLogo}
-                        alt={event.govtLogoAlt}
+                        src={program.govtLogo}
+                        alt={program.govtLogoAlt}
                         className="w-full h-full object-contain"
                       />
                     </div>
                   )}
                 </div>
-                <div className="p-6 flex flex-col flex-grow justify-between">
+                <div className="p-5 flex flex-col flex-grow justify-between">
                   <div>
                     <div className="flex items-center gap-2 text-xs text-green-800 font-semibold uppercase tracking-wider mb-2">
-                      <Calendar className="w-3.5 h-3.5" />
-                      <span>{event.date}</span>
+                      <Calendar className="w-3.5 h-3.5 shrink-0" />
+                      <span className="truncate">{program.date}</span>
                     </div>
-                    <h2 className="text-xl font-semibold text-gray-900 group-hover:text-green-800 transition-colors leading-snug">
-                      {event.title}
+                    <h2 className="text-lg font-semibold text-gray-900 group-hover:text-green-800 transition-colors leading-snug">
+                      {program.title}
                     </h2>
                     <p className="mt-2 text-sm text-gray-600 line-clamp-3 leading-relaxed">
-                      {event.summary}
+                      {program.summary}
                     </p>
                   </div>
                   <div className="mt-5 pt-4 border-t border-gray-100 flex items-center justify-between gap-3 text-xs font-semibold text-green-900">
                     <span className="inline-flex items-center gap-1.5 min-w-0 truncate">
                       <MapPin className="w-3.5 h-3.5 shrink-0" />
-                      <span className="truncate">{event.venue}</span>
+                      <span className="truncate">{program.venue}</span>
                     </span>
                     <span className="inline-flex items-center gap-1 shrink-0 group-hover:translate-x-1 transition-transform">
                       Explore <ArrowRight className="w-3.5 h-3.5" />
@@ -200,16 +201,16 @@ export default function EventsPage() {
         </div>
       </section>
 
-      {/* Detailed Event Sections */}
+      {/* Detailed Program Sections */}
       <div className="font-manrope">
-        {filteredEvents.map((event, idx) => {
+        {filteredPrograms.map((program, idx) => {
           const isDark = idx % 2 === 0;
 
           return (
             <section
-              key={event.id}
-              id={event.id}
-              className={`py-16 sm:py-20 px-4 sm:px-6 lg:px-12 scroll-mt-24 ${
+              key={program.id}
+              id={program.id}
+              className={`py-16 sm:py-20 px-4 sm:px-6 lg:px-12 scroll-mt-24 overflow-hidden ${
                 isDark
                   ? "bg-[#162b1b] text-white"
                   : "bg-[#f8fced] text-gray-900 border-t border-b border-green-900/10"
@@ -227,7 +228,7 @@ export default function EventsPage() {
                             : "bg-green-800 text-white"
                         }`}
                       >
-                        {event.category}
+                        {program.category}
                       </span>
                       <span
                         className={`px-3.5 py-1 rounded-full text-xs font-medium border ${
@@ -236,11 +237,11 @@ export default function EventsPage() {
                             : "border-green-900/25 text-green-900 bg-white"
                         }`}
                       >
-                        {event.status}
+                        {program.status}
                       </span>
                     </div>
 
-                    {event.govtLogo && (
+                    {program.govtLogo && (
                       <div
                         className={`inline-flex items-center gap-3.5 px-4 py-2.5 mb-5 rounded-2xl border shadow-sm ${
                           isDark
@@ -250,8 +251,8 @@ export default function EventsPage() {
                       >
                         <div className="h-14 w-14 sm:h-16 sm:w-16 rounded-xl bg-white p-1.5 shadow-sm border border-amber-200/80 shrink-0 flex items-center justify-center">
                           <img
-                            src={event.govtLogo}
-                            alt={event.govtLogoAlt}
+                            src={program.govtLogo}
+                            alt={program.govtLogoAlt}
                             className="w-full h-full object-contain"
                           />
                         </div>
@@ -264,7 +265,7 @@ export default function EventsPage() {
                             In Collaboration With
                           </p>
                           <p className="text-sm sm:text-base font-semibold leading-snug">
-                            {event.govtLogoLabel}
+                            {program.govtLogoLabel}
                           </p>
                           <p
                             className={`text-xs ${
@@ -278,15 +279,15 @@ export default function EventsPage() {
                     )}
 
                     <h2 className="text-3xl sm:text-4xl lg:text-5xl font-light leading-tight">
-                      {event.title}
+                      {program.title}
                     </h2>
-                    {event.subtitle && (
+                    {program.subtitle && (
                       <p
                         className={`mt-3 text-lg sm:text-xl font-medium ${
                           isDark ? "text-[#edffaa]" : "text-green-800"
                         }`}
                       >
-                        {event.subtitle}
+                        {program.subtitle}
                       </p>
                     )}
                   </div>
@@ -304,7 +305,7 @@ export default function EventsPage() {
                         <Calendar className="w-3.5 h-3.5" />
                         <span>Date</span>
                       </div>
-                      <p className="text-sm font-semibold">{event.date}</p>
+                      <p className="text-sm font-semibold">{program.date}</p>
                     </div>
                     <div
                       className={`p-3.5 rounded-2xl border ${
@@ -317,7 +318,7 @@ export default function EventsPage() {
                         <Clock className="w-3.5 h-3.5" />
                         <span>Schedule</span>
                       </div>
-                      <p className="text-sm font-semibold">{event.time}</p>
+                      <p className="text-sm font-semibold">{program.time}</p>
                     </div>
                     <div
                       className={`p-3.5 rounded-2xl border ${
@@ -330,7 +331,7 @@ export default function EventsPage() {
                         <MapPin className="w-3.5 h-3.5" />
                         <span>Venue</span>
                       </div>
-                      <p className="text-sm font-semibold">{event.venue}</p>
+                      <p className="text-sm font-semibold">{program.venue}</p>
                     </div>
                     <div
                       className={`p-3.5 rounded-2xl border ${
@@ -343,29 +344,28 @@ export default function EventsPage() {
                         <Ticket className="w-3.5 h-3.5" />
                         <span>Access / Reach</span>
                       </div>
-                      <p className="text-sm font-semibold">{event.entry}</p>
+                      <p className="text-sm font-semibold">{program.entry}</p>
                     </div>
                   </div>
                 </div>
 
-                {/* Main Content Grid */}
-                <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-                  {/* Left Narrative & Details */}
+                {/* Narrative & Highlights Grid */}
+                <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                  {/* Left Narrative, Subsections, Journey & Artists */}
                   <div className="lg:col-span-7 space-y-6">
                     <div
                       className={`space-y-4 text-base sm:text-lg leading-relaxed font-light ${
                         isDark ? "text-gray-200" : "text-gray-700"
                       }`}
                     >
-                      {event.paragraphs.map((paragraph, pIdx) => (
+                      {program.paragraphs.map((paragraph, pIdx) => (
                         <p key={pIdx}>{paragraph}</p>
                       ))}
                     </div>
 
-                    {/* Optional Subsections (e.g., 750 dancers, Supporting Gurus) */}
-                    {event.sections && event.sections.length > 0 && (
+                    {program.sections && program.sections.length > 0 && (
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
-                        {event.sections.map((sec, sIdx) => (
+                        {program.sections.map((sec, sIdx) => (
                           <div
                             key={sIdx}
                             className={`p-5 rounded-2xl border ${
@@ -393,8 +393,7 @@ export default function EventsPage() {
                       </div>
                     )}
 
-                    {/* 4-Year Journey if present */}
-                    {event.journey && event.journey.length > 0 && (
+                    {program.journey && program.journey.length > 0 && (
                       <div
                         className={`p-6 rounded-3xl border ${
                           isDark
@@ -410,7 +409,7 @@ export default function EventsPage() {
                           4-Year Cultural Journey
                         </h3>
                         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                          {event.journey.map((item, jIdx) => (
+                          {program.journey.map((item, jIdx) => (
                             <div
                               key={jIdx}
                               className={`p-4 rounded-2xl ${
@@ -437,8 +436,7 @@ export default function EventsPage() {
                       </div>
                     )}
 
-                    {/* Eminent Artists if present */}
-                    {event.eminentArtists && event.eminentArtists.length > 0 && (
+                    {program.eminentArtists && program.eminentArtists.length > 0 && (
                       <div
                         className={`p-6 rounded-3xl border ${
                           isDark
@@ -454,7 +452,7 @@ export default function EventsPage() {
                           Eminent Artists Who Graced the Stage
                         </h3>
                         <div className="flex flex-wrap gap-2.5">
-                          {event.eminentArtists.map((artist, aIdx) => (
+                          {program.eminentArtists.map((artist, aIdx) => (
                             <div
                               key={aIdx}
                               className={`px-3.5 py-2 rounded-xl text-xs sm:text-sm border ${
@@ -470,8 +468,10 @@ export default function EventsPage() {
                         </div>
                       </div>
                     )}
+                  </div>
 
-                    {/* Impact Highlights */}
+                  {/* Right Impact Highlights, Partners & Quote */}
+                  <div className="lg:col-span-5 space-y-5">
                     <div
                       className={`p-6 rounded-3xl border ${
                         isDark
@@ -487,7 +487,7 @@ export default function EventsPage() {
                         Impact &amp; Key Highlights
                       </h3>
                       <ul className="space-y-3">
-                        {event.highlights.map((item, hIdx) => (
+                        {program.highlights.map((item, hIdx) => (
                           <li key={hIdx} className="flex items-start gap-3">
                             <CheckCircle2
                               className={`w-5 h-5 shrink-0 mt-0.5 ${
@@ -506,15 +506,14 @@ export default function EventsPage() {
                       </ul>
                     </div>
 
-                    {/* Partners & Organisers */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      {event.partners.map((partner, ptIdx) => (
+                    <div className="grid grid-cols-1 gap-4">
+                      {program.partners.map((partner, ptIdx) => (
                         <div
                           key={ptIdx}
                           className={`p-4 rounded-2xl border ${
                             isDark
                               ? "bg-white/5 border-white/10"
-                              : "bg-[#f5f3ed] border-gray-900/10"
+                              : "bg-white border-gray-900/10"
                           }`}
                         >
                           <p
@@ -535,7 +534,6 @@ export default function EventsPage() {
                       ))}
                     </div>
 
-                    {/* Closing Quote */}
                     <div
                       className={`p-5 rounded-2xl border-l-4 ${
                         isDark
@@ -544,76 +542,36 @@ export default function EventsPage() {
                       }`}
                     >
                       <p className="text-base sm:text-lg font-medium italic">
-                        &ldquo;{event.closingLine}&rdquo;
+                        &ldquo;{program.closingLine}&rdquo;
                       </p>
                     </div>
                   </div>
+                </div>
 
-                  {/* Right Photo Gallery */}
-                  <div className="lg:col-span-5 space-y-4">
-                    <div className="flex items-center justify-between">
-                      <span
-                        className={`inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider ${
-                          isDark ? "text-[#edffaa]" : "text-green-900"
-                        }`}
-                      >
-                        <Images className="w-4 h-4" />
-                        Event Gallery ({event.gallery.length}{" "}
-                        {event.gallery.length === 1 ? "Photo" : "Photos"})
-                      </span>
-                      <span className="text-xs opacity-70">
-                        Click any photo to enlarge
-                      </span>
-                    </div>
-
-                    {/* Featured / Primary Visual */}
-                    <button
-                      type="button"
-                      onClick={() => openLightbox(event.gallery, 0, event.title)}
-                      className="group relative block w-full overflow-hidden rounded-3xl border border-current/15 shadow-lg text-left focus:outline-none focus:ring-2 focus:ring-[#edffaa]"
+                {/* Auto-Sliding Horizontal Gallery (Index Slider Animation Style) */}
+                <div className="mt-12 pt-8 border-t border-current/15">
+                  <div className="flex flex-wrap items-center justify-between gap-3 mb-2">
+                    <span
+                      className={`inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider ${
+                        isDark ? "text-[#edffaa]" : "text-green-900"
+                      }`}
                     >
-                      <div
-                        className={`w-full overflow-hidden bg-black/20 ${
-                          event.gallery.length === 1 ? "aspect-square" : "aspect-[4/3]"
-                        }`}
-                      >
-                        <img
-                          src={event.gallery[0].src}
-                          alt={event.gallery[0].alt}
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                        />
-                      </div>
-                      <div className="p-4 bg-black/60 backdrop-blur-sm text-white">
-                        <p className="text-xs sm:text-sm leading-snug">
-                          {event.gallery[0].caption}
-                        </p>
-                      </div>
-                    </button>
-
-                    {/* Additional Thumbnails Grid */}
-                    {event.gallery.length > 1 && (
-                      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 gap-3">
-                        {event.gallery.slice(1).map((photo, gIdx) => (
-                          <button
-                            key={gIdx}
-                            type="button"
-                            onClick={() =>
-                              openLightbox(event.gallery, gIdx + 1, event.title)
-                            }
-                            className="group relative overflow-hidden rounded-2xl border border-current/15 shadow-sm text-left focus:outline-none focus:ring-2 focus:ring-[#edffaa]"
-                          >
-                            <div className="aspect-[4/3] w-full overflow-hidden bg-black/20">
-                              <img
-                                src={photo.src}
-                                alt={photo.alt}
-                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                              />
-                            </div>
-                          </button>
-                        ))}
-                      </div>
-                    )}
+                      <Images className="w-4 h-4" />
+                      Program Gallery ({program.gallery.length}{" "}
+                      {program.gallery.length === 1 ? "Photo" : "Photos"})
+                    </span>
+                    <span className="text-xs opacity-75">
+                      Hover to pause · Click any photo to enlarge
+                    </span>
                   </div>
+
+                  <ProgramImageSlider
+                    images={program.gallery}
+                    isDark={isDark}
+                    onImageClick={(imageIndex) =>
+                      openLightbox(program.gallery, imageIndex, program.title)
+                    }
+                  />
                 </div>
               </div>
             </section>
@@ -629,12 +587,12 @@ export default function EventsPage() {
               Support Our Mission
             </p>
             <h2 className="text-3xl sm:text-4xl font-light leading-tight">
-              Partner With Ekarth Foundation for Future Events &amp; Scholarships
+              Partner With Ekarth Foundation for Future Programs &amp; Scholarships
             </h2>
             <p className="mt-3 text-gray-300 font-light text-base sm:text-lg leading-relaxed">
-              Help us reach more deserving students with educational assistance
-              and keep Maharashtra&apos;s cultural heritage thriving for
-              generations to come.
+              Help us reach more deserving students with educational assistance,
+              competitive exam mentoring, and keep Maharashtra&apos;s cultural
+              heritage thriving for generations to come.
             </p>
           </div>
 

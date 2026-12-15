@@ -1,6 +1,103 @@
-export const eventCategories = ["All", "Cultural Heritage", "Education & Welfare"];
+export const programCategories = ["All", "Education & Welfare", "Cultural Heritage"];
 
-export const eventsData = [
+export const programsData = [
+  {
+    id: "upsc-guidance-and-felicitation",
+    title: "UPSC & Competitive Exam Guidance Programme",
+    subtitle: "Vidya Prabodhini · Competitive Examination Guidance Centre, Kolhapur",
+    category: "Education & Welfare",
+    status: "Youth Empowerment Initiative",
+    date: "Saturday, 5 September 2026",
+    time: "Guidance, Test & Felicitation Session",
+    venue: "Vidya Prabodhini, Kolhapur",
+    entry: "UPSC & Competitive Exam Aspirants",
+    coverImage: "/events/upsc-group-photo.jpeg",
+    gallery: [
+      {
+        src: "/events/upsc-group-photo.jpeg",
+        alt: "Hon. Chandrakant Dada Patil with UPSC aspirants and mentors at Vidya Prabodhini, Kolhapur",
+        caption: "Hon. Chandrakant Dada Patil with UPSC & competitive exam aspirants and mentors at Vidya Prabodhini, Kolhapur",
+      },
+      {
+        src: "/events/upsc-chandrakant-patil-address.jpeg",
+        alt: "Hon. Chandrakant Dada Patil addressing UPSC aspirants during the 5 September 2026 programme",
+        caption: "Hon. Chandrakant Dada Patil sharing guidance and encouragement with civil service aspirants",
+      },
+      {
+        src: "/events/upsc-interactive-panel.jpeg",
+        alt: "Interactive discussion session with Hon. Chandrakant Dada Patil and faculty members",
+        caption: "Interactive mentoring dialogue between Hon. Chandrakant Dada Patil, faculty, and students",
+      },
+      {
+        src: "/events/upsc-felicitation.jpeg",
+        alt: "Meritorious students being felicitated with trophies at Vidya Prabodhini",
+        caption: "Trophy felicitation honouring dedicated and high-performing aspirants",
+      },
+      {
+        src: "/events/upsc-practice-test.jpeg",
+        alt: "Aspirants taking a written competitive examination practice test",
+        caption: "Aspirants appearing for the structured written practice test session",
+      },
+      {
+        src: "/events/upsc-classroom-seminar.jpeg",
+        alt: "Classroom seminar session for UPSC and competitive exam preparation",
+        caption: "Focused UPSC guidance seminar with students at the Vidya Prabodhini hall",
+      },
+      {
+        src: "/events/upsc-strategy-session.jpeg",
+        alt: "Exam preparation strategy session led by mentors",
+        caption: "Mentors guiding students on structured preparation and exam strategy",
+      },
+      {
+        src: "/events/upsc-youth-speaker.jpeg",
+        alt: "Speaker addressing UPSC aspirants from the podium",
+        caption: "Speaker sharing practical insights and preparation experiences with aspirants",
+      },
+      {
+        src: "/events/upsc-mentor-address-1.jpeg",
+        alt: "Faculty speaker addressing students and parents",
+        caption: "Faculty guidance address for aspirants and their families",
+      },
+      {
+        src: "/events/upsc-mentor-address-2.jpeg",
+        alt: "Centre mentor speaking on competitive examination readiness",
+        caption: "Mentorship remarks on disciplined study and consistent evaluation",
+      },
+      {
+        src: "/events/upsc-audience-hall.jpeg",
+        alt: "Students and parents seated attentively in the seminar hall",
+        caption: "Students and parents participating in the guidance programme",
+      },
+      {
+        src: "/events/upsc-classroom-notes.jpeg",
+        alt: "Students taking notes during the competitive exam session",
+        caption: "Aspirants actively taking notes during the guidance lecture",
+      },
+    ],
+    partners: [
+      {
+        role: "Guidance & Inspiration",
+        name: "Hon. Chandrakant Dada Patil (Minister for Higher & Technical Education and Parliamentary Affairs, Government of Maharashtra)",
+      },
+      {
+        role: "In Association With",
+        name: "Vidya Prabodhini (Spardha Pariksha Margadarshan Kendra, Kolhapur) & Ekarth Foundation",
+      },
+    ],
+    summary:
+      "Held on 5 September 2026 at Vidya Prabodhini, Kolhapur, this UPSC and competitive examination guidance programme brought together aspirants, mentors, and Hon. Chandrakant Dada Patil for interactive mentoring, practice testing, and student felicitation.",
+    paragraphs: [
+      "On Saturday, 5 September 2026, a dedicated UPSC and competitive examination guidance programme was conducted at Vidya Prabodhini, Kolhapur, empowering civil services aspirants with structured preparation, mentorship, and encouragement.",
+      "Hon. Shri Chandrakant Dada Patil interacted closely with the students and addressed the gathering, motivating young aspirants from across the region to pursue administrative and public-service careers with confidence and discipline.",
+      "The programme combined classroom strategy sessions, a written practice assessment, open interactive discussions with mentors, and a felicitation ceremony honouring meritorious achievers.",
+    ],
+    highlights: [
+      "Interactive UPSC & competitive examination mentoring sessions with experienced faculty",
+      "Structured written practice test to strengthen exam temperament and readiness",
+      "Inspiring guidance address by Hon. Chandrakant Dada Patil and trophy felicitation of deserving students",
+    ],
+    closingLine: "Empowering dedicated UPSC aspirants with the right mentorship, confidence, and direction.",
+  },
   {
     id: "scholarship-and-raincoat-distribution",
     title: "Scholarship & Raincoat Distribution Programme",
@@ -160,14 +257,12 @@ export const eventsData = [
     closingLine:
       "At Ekarth Foundation, we are committed to keeping our cultural heritage alive by supporting the artists and teachers who carry it forward.",
   },
-
-
   {
     id: "bhavgeet-ek-smaranranjan",
     title: "Bhavgeet: Ek Smaranranjan, An Evening of Marathi Melodies",
     subtitle: "Celebrating the Timeless Tradition of Marathi Bhavgeet",
     category: "Cultural Heritage",
-    status: "Featured Event",
+    status: "Featured Programme",
     date: "Thursday, 10 December 2026",
     time: "6:00 PM Onwards",
     venue: "Balgandharva Rangmandir, Pune",

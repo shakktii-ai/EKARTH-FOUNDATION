@@ -4,6 +4,15 @@ const nextConfig = {
   images: {
     domains: ["picsum.photos"], // ✅ allow external images
   },
+  async redirects() {
+    return [
+      {
+        source: "/events",
+        destination: "/programs",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 
