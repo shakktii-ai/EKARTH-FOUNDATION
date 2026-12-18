@@ -141,7 +141,7 @@ export default function Our() {
               10,000+
             </span>
             <p className="mt-4 text-base sm:text-lg text-gray-200 font-light">
-              Targeted beneficiaries across Pune and surrounding communities by 2027.
+              Targeted beneficiaries across Maharashtra and surrounding communities by 2027.
             </p>
           </div>
 
@@ -150,7 +150,7 @@ export default function Our() {
               500+
             </span>
             <p className="mt-4 text-base sm:text-lg text-gray-200 font-light">
-              Healthcare and wellness camps to be organised across Pune till 2027.
+              Healthcare and wellness camps to be organised across Maharashtra till 2027.
             </p>
           </div>
         </div>
